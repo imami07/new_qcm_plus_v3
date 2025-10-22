@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"><title>Stagiaires</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head><body class="p-4"><div class="container">
+  <h1 class="mb-4">Stagiaires</h1>
+
+  <% if (msg==='CREATED') { %><div class="alert alert-success">Stagiaire créé.</div><% } %>
+  <% if (msg==='UPDATED') { %><div class="alert alert-success">Stagiaire mis à jour.</div><% } %>
+  <% if (msg==='PWRESET') { %><div class="alert alert-success">Mot de passe réinitialisé.</div><% } %>
+  <% if (msg==='DELETED') { %><div class="alert alert-success">Stagiaire supprimé.</div><% } %>
+  <% if (err==='HAS_ATTEMPTS') { %><div class="alert alert-warning">Suppression impossible: des tentatives existent.</div><% } %>
+
+  <a class="btn btn-success mb-3" href="/admin/stagiaires/new">Nouveau</a>
+  <table class="table table-striped align-middle">
+    <thead><tr><th>ID</th><th>Login</th><th>Nom</th><th>Entreprise</th><th></th></tr></thead>
+    <tbody>
+      <% items.forEach(u=>{ %>
+        <tr>
+          <td><%= u.id %></td>
+          <td><%= u.login %></td>
+          <td><%= u.last_name %> <%= u.first_name %></td>
+          <td><%= u.company || '' %></td>
+          <td class="text-end">
+            <a class="btn btn-sm btn-primary" href="/admin/stagiaires/<%= u.id %>/edit">Éditer</a>
+            <form class="d-inline" method="post" action="/admin/stagiaires/<%= u.id %>/delete">
+              <button class="btn btn-sm btn-outline-danger" onclick="return confirm('Supprimer ?')">Supprimer</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+  <a href="/admin" class="btn btn-link">← Retour</a>
+</div></body></html>
