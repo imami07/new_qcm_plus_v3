@@ -1,0 +1,23 @@
+questionnaire_titre,questionnaire_description,questionnaire_duree,question_enonce,question_type,question_points,choix_libelle,choix_is_correct
+Quiz JavaScript,Test de connaissances JavaScript,30,Quel est le type de données de null en JavaScript?,single,1,Object,1
+Quiz JavaScript,Test de connaissances JavaScript,30,Quel est le type de données de null en JavaScript?,single,1,Null,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Quel est le type de données de null en JavaScript?,single,1,Undefined,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Quel est le type de données de null en JavaScript?,single,1,String,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Quels sont des types primitifs en JavaScript?,multiple,2,String,1
+Quiz JavaScript,Test de connaissances JavaScript,30,Quels sont des types primitifs en JavaScript?,multiple,2,Number,1
+Quiz JavaScript,Test de connaissances JavaScript,30,Quels sont des types primitifs en JavaScript?,multiple,2,Boolean,1
+Quiz JavaScript,Test de connaissances JavaScript,30,Quels sont des types primitifs en JavaScript?,multiple,2,Object,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Quels sont des types primitifs en JavaScript?,multiple,2,Array,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Comment déclare-t-on une constante en JavaScript?,single,1,const,1
+Quiz JavaScript,Test de connaissances JavaScript,30,Comment déclare-t-on une constante en JavaScript?,single,1,let,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Comment déclare-t-on une constante en JavaScript?,single,1,var,0
+Quiz JavaScript,Test de connaissances JavaScript,30,Comment déclare-t-on une constante en JavaScript?,single,1,constant,0
+Quiz Python,Test de connaissances Python,45,Quelle fonction permet d'afficher du texte en Python?,single,1,print(),1
+Quiz Python,Test de connaissances Python,45,Quelle fonction permet d'afficher du texte en Python?,single,1,echo(),0
+Quiz Python,Test de connaissances Python,45,Quelle fonction permet d'afficher du texte en Python?,single,1,console.log(),0
+Quiz Python,Test de connaissances Python,45,Quelle fonction permet d'afficher du texte en Python?,single,1,display(),0
+Quiz Python,Test de connaissances Python,45,Quels sont des types de données mutables en Python?,multiple,2,List,1
+Quiz Python,Test de connaissances Python,45,Quels sont des types de données mutables en Python?,multiple,2,Dictionary,1
+Quiz Python,Test de connaissances Python,45,Quels sont des types de données mutables en Python?,multiple,2,Set,1
+Quiz Python,Test de connaissances Python,45,Quels sont des types de données mutables en Python?,multiple,2,Tuple,0
+Quiz Python,Test de connaissances Python,45,Quels sont des types de données mutables en Python?,multiple,2,String,0

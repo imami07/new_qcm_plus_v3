@@ -4,13 +4,19 @@
   "description": "Plateforme de gestion et évaluation des compétences",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
     "dev": "nodemon server.js",
+    "start": "node server.js",
     "seed": "node scripts/seed.js",
-    "import": "node scripts/import_qcmplus.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "create:stagiaire": "node scripts/create_user.js",
+    "db:inspect": "node scripts/db_inspect.js",
+    "rebuild": "node scripts/rebuild.js",
+    "inspect:schema": "node scripts/inspect_schema.js"
   },
-  "keywords": ["qcm", "evaluation", "education"],
+  "keywords": [
+    "qcm",
+    "evaluation",
+    "education"
+  ],
   "author": "Hajar Imami",
   "license": "ISC",
   "type": "commonjs",
@@ -22,23 +28,11 @@
     "express": "^5.1.0",
     "express-session": "^1.18.2",
     "morgan": "^1.10.1",
+    "multer": "^2.0.2",
     "sequelize": "^6.37.7",
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
-  },
-  "scripts": {
-  "dev": "nodemon server.js",
-  "start": "node server.js",
-  "seed": "node scripts/seed.js",
-  "create:stagiaire": "node scripts/create_user.js",
-  "db:inspect": "node scripts/db_inspect.js",
-  "rebuild": "node scripts/rebuild.js",
-  "inspect:schema": "node scripts/inspect_schema.js"
-
-
-
-}
-
+  }
 }
